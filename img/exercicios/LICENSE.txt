@@ -17,3 +17,15 @@ Adicionadas em 2026-10-02 (cada uma aparada/redimensionada e convertida para Web
 - mesa-flexora-unilateral.webp: wger exercicio 365 "Leg Curls (laying)", autor Everkinetic, CC-BY-SA 3.0
 - graviton.webp: wger exercicio 475 "Pull-ups", autor Imobard, CC-BY-SA 4.0
 - antebraco-excentrico.webp: wger exercicio 1333 "Forearm Curls (underhand grip)", CC-BY-SA 4.0, autor nao informado no wger (1 quadro do WebP animado original)
+
+Adicionadas em 2026-11-23 (v30.35.0; aparadas, max. 640px, WebP; nenhuma marcada como IA no wger):
+- puxada-neutra-v2.webp: wger 1136 "Neutral-grip chest pulldown", autor Franpol, CC-BY-SA 4.0
+- rosca-alternada-martelo-v2.webp: wger 1567 "Alternating dumbbell hammer curl", autor Mariano_O, CC-BY-SA 4.0
+- elevacao-lateral-halter-v2.webp: wger 348 "Lateral Raises" (2o quadro), autor Everkinetic, CC-BY-SA 3.0
+- abdominal-infra-elevacao-pernas-v2.webp: wger 377 "Leg Raises, Lying" (2o quadro), autor Everkinetic, CC-BY-SA 3.0
+- panturrilha-sentado.webp: wger 1620 "Seated Dumbbell Calf Raise", autor AlucardEvil40, CC-BY-SA 4.0
+- ponte-isometrica.webp: wger 265 "Glute Bridge", CC-BY-SA 4.0, autor nao informado no wger
+- agachamento-bulgaro.webp: wger 1706 "Bulgarian Squat with Dumbbells", autor AlucardEvil40, CC-BY-SA 4.0
+- remada-com-apoio-no-peito.webp: wger 1283 "Incline Chest-Supported Dumbbell Row", autor carlos3c, CC-BY-SA 4.0
+- triceps-unilateral-na-polia.webp: wger 1298 "High-Cable Cross Tricep Extention - NB", autor JackSparrow, CC-BY-SA 4.0
+- remada-barra-supinada-em-pe.webp: wger 84 "Bent Over Rowing Reverse", autor Everkinetic, CC-BY-SA 3.0
