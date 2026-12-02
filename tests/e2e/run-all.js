@@ -22,6 +22,7 @@ const BATERIAS = [
   ['xss4.js', 'varredura de sinks de HTML: feed público e telas do aluno'],
   ['v30_33.js', 'dia F, obs atual x historico, card ULTIMO TREINO, troca e calibrar'],
   ['v30_34.js', 'editar registro ja feito: aluno e trainer'],
+  ['v30_36.js', 'fotos de evolucao: comparacao lado a lado, envio em lote, remover'],
 ];
 
 const args = process.argv.slice(2);

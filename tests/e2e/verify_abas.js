@@ -107,7 +107,7 @@ const estado = page => page.evaluate(() => ({ aba: APP.alunoAba, attr: document.
     await page.click('#btn-aluno-peso'); await page.waitForTimeout(300);
     ok(await visivel(page, '#modal-peso'), 'CORPO › REGISTRAR abre o modal de peso');
     const resumo = await page.evaluate(() => [document.getElementById('pr-valor').textContent, document.getElementById('pr-sub').textContent]);
-    ok(resumo[0] === '81.8' && /02\/11\/26/.test(resumo[1]) && /▼ 0\.2 kg/.test(resumo[1]), 'resumo de peso: último valor, data e variação', resumo.join(' | '));
+    ok(resumo[0] === '81.8' && resumo[1].indexOf(new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: '2-digit' })) === 0 && /▼ 0\.2 kg/.test(resumo[1]), 'resumo de peso: último valor, data e variação', resumo.join(' | '));
     await page.click('#modal-peso button[aria-label="Fechar"]'); await page.waitForTimeout(200);
     await page.click('#aluno-abas [data-aba="treino"]'); await page.waitForTimeout(300);
     await page.click('#aluno-mapa-painel .pronto'); await page.waitForTimeout(300);

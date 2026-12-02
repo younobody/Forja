@@ -130,6 +130,9 @@ async function installMock(page, opts = {}) {
       case 'getAluno': out = body.pin === '1234' ? montarAluno(hojeMs) : { error: 'aluno/pin invalido' }; if (body.pin === '1234' && opts.mutateAluno) opts.mutateAluno(out); break;
       case 'getAdmin': out = body.key === 'admin' ? montarAdmin(hojeMs) : { error: 'unauthorized' }; if (body.key === 'admin' && opts.mutateAdmin) opts.mutateAdmin(out); break;
       case 'listarIds': out = { ids: ['demo', 'maria'] }; break;
+      // v30.36.0: fotos de evolucao (opts.fotos = lista de {pk,data,pose,tipo,obs,thumb}; opts.fotosCheias = {pk: dataURL})
+      case 'listarFotos': out = body.pin === '1234' ? { fotos: opts.fotos || [] } : { error: 'aluno/pin invalido' }; break;
+      case 'getFoto': out = (opts.fotosCheias && opts.fotosCheias[body.pk]) ? { pk: Number(body.pk), imagem: opts.fotosCheias[body.pk] } : { error: 'foto nao encontrada' }; break;
       default: out = { error: 'unknown action: ' + body.action };
     }
     await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(out), headers: { 'access-control-allow-origin': '*' } });

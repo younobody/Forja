@@ -197,8 +197,10 @@
  * disparam aviso); card ULTIMO TREINO sem o marcador interno de series; TROCA nao herda mais a carga do exercicio antigo; 'calibrar' nao vira carga.
  * v30.34.0: EDITAR REGISTRO ja feito (lapis no historico, aluno e trainer); banco: f_editar_registro_core + acoes editarRegistroAluno/editarRegistro.
  * v30.35.0: imagens de exercicio (10 novas do wger, 4 delas substituindo imagens erradas com nome -v2); so IMG_FAMILIA.
+ * v30.36.0: FOTOS DE EVOLUCAO na aba CORPO (comparacao lado a lado por pose, legenda mes/ano, envio em lote);
+ *   banco: tabela fotos + acoes listarFotos/getFoto/salvarFoto/removerFoto (migration 20261202190000_forja_fotos).
  */
-const CACHE_VERSION = 'forja-v30.35.0';
+const CACHE_VERSION = 'forja-v30.36.0';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const SHELL_URL = './forja.html';
 // Opcionais: se falharem, o app continua (so perde o offline desse item).

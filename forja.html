@@ -3702,6 +3702,48 @@
   .pr-sub { margin-top: 7px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; line-height: 1.35; color: var(--text-dim); }
   .pr-btn { flex: none; }
 
+
+  /* ---- v30.36.0 aba CORPO: FOTOS DE EVOLUCAO (comparacao lado a lado) ---- */
+  .ft-card { padding: 14px 14px 16px; margin-bottom: 1rem; }
+  .ft-cab { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+  .ft-seg { display: flex; gap: 6px; margin-bottom: 8px; }
+  .ft-seg button { flex: 1; min-height: 40px; padding: 6px 4px; border: 1px solid var(--border); border-radius: var(--r-md);
+    background: var(--surface-1); color: var(--text-dim); font-family: 'JetBrains Mono', monospace; font-size: var(--fs-label);
+    font-weight: 600; letter-spacing: .06em; cursor: pointer; }
+  .ft-seg button[aria-pressed="true"] { border-color: var(--brasa-3); background: var(--acc-soft); color: var(--text); }
+  .ft-seg button .ft-n { color: var(--text-faint); font-weight: 500; margin-left: 4px; }
+  .ft-par { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .ft-par.ft-um { grid-template-columns: 1fr; max-width: 60%; margin-left: auto; margin-right: auto; }
+  .ft-fig { margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .ft-moldura { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; padding: 0; border: 1px solid var(--border);
+    border-radius: var(--r-md); overflow: hidden; background: var(--surface-1); cursor: zoom-in; }
+  .ft-moldura img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; display: block; }
+  .ft-leg { position: absolute; left: 6px; bottom: 6px; padding: 3px 7px; border-radius: var(--r-xs); background: rgba(11,14,19,.82);
+    color: #fff; font-family: 'Bebas Neue', sans-serif; font-size: 1.25rem; line-height: 1; letter-spacing: .04em; pointer-events: none; }
+  .ft-tag { position: absolute; left: 6px; top: 6px; padding: 2px 6px; border-radius: var(--r-xs); background: rgba(11,14,19,.82);
+    color: var(--text-dim); font-family: 'JetBrains Mono', monospace; font-size: var(--fs-micro); font-weight: 600; letter-spacing: .08em; pointer-events: none; }
+  .ft-tag.ft-agora { color: var(--acc-ink); }
+  .ft-nav { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+  .ft-nav button { min-width: 44px; min-height: 40px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface-1);
+    color: var(--text); font-size: 1rem; cursor: pointer; }
+  .ft-nav button:disabled { opacity: .35; cursor: default; }
+  .ft-nav span { font-family: 'JetBrains Mono', monospace; font-size: var(--fs-micro); color: var(--text-faint); text-align: center; }
+  .ft-sub { margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: var(--fs-label); line-height: 1.4; color: var(--text-dim); }
+  .ft-vazio { padding: 18px 8px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: var(--fs-label); color: var(--text-dim); }
+  .ft-rm { align-self: center; min-height: 32px; padding: 2px 8px; border: 0; background: none; color: var(--text-faint);
+    font-family: 'JetBrains Mono', monospace; font-size: var(--fs-micro); text-decoration: underline; cursor: pointer; }
+  #ft-zoom { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.94); padding: 12px; }
+  #ft-zoom img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  #ft-zoom .ft-leg { left: 16px; bottom: 16px; font-size: 1.75rem; }
+  .ft-lote { display: flex; flex-direction: column; gap: 10px; }
+  .ft-item { display: grid; grid-template-columns: 72px 1fr; gap: 10px; align-items: start; padding: 8px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-1); }
+  .ft-item img { width: 72px; height: 96px; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-2); }
+  .ft-item .ft-campos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .ft-item .ft-campos > :first-child { grid-column: 1 / -1; }
+  .ft-item label { display: block; font-family: 'JetBrains Mono', monospace; font-size: var(--fs-micro); color: var(--text-faint); letter-spacing: .06em; margin-bottom: 2px; }
+  .ft-item input, .ft-item select { width: 100%; font-size: var(--fs-body); }
+  .ft-item .ft-st { grid-column: 1 / -1; font-family: 'JetBrains Mono', monospace; font-size: var(--fs-micro); color: var(--text-dim); }
+
   /* ---- aba MAIS: lista de acoes (cada uma abre o modal/tela que ja existia) ---- */
   .mais-lista { display: flex; flex-direction: column; gap: 8px; margin-bottom: 1.25rem; }
   .mais-k { margin: 0 2px 2px; font-family: 'JetBrains Mono', monospace; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.1em; line-height: 1; color: var(--text-faint); }
@@ -5080,6 +5122,17 @@
       </div>
       <button id="btn-aluno-peso" class="btn btn-ico pr-btn" type="button"><svg class="icn icn--20" aria-hidden="true" focusable="false"><use href="#icn-adicionar"></use></svg>REGISTRAR</button>
     </section>
+    <!-- v30.36.0: FOTOS DE EVOLUCAO. renderFotos() monta o conteudo; as imagens so entram por .src (nunca por innerHTML). -->
+    <section id="aluno-fotos" class="glass ft-card" data-pane="corpo" aria-labelledby="ft-k">
+      <div class="ft-cab">
+        <h2 id="ft-k" class="pr-k">FOTOS · EVOLUÇÃO</h2>
+        <button type="button" class="btn btn-ico pr-btn" id="ft-add"><svg class="icn icn--20" aria-hidden="true" focusable="false"><use href="#icn-adicionar"></use></svg>ADICIONAR</button>
+        <input id="ft-arquivo" type="file" accept="image/*" multiple class="hidden" aria-label="Escolher fotos para adicionar">
+      </div>
+      <div class="ft-seg" role="group" aria-label="Pose" id="ft-seg-pose"></div>
+      <div class="ft-seg" role="group" aria-label="Tipo" id="ft-seg-tipo"></div>
+      <div id="ft-corpo" aria-live="polite"><div class="ft-vazio">Carregando fotos…</div></div>
+    </section>
     <!-- v24: Mapa Muscular (heroi do home) -->
     <!-- v30.3.0: o desenho e ESTATICO aqui (SVG de ~17 KB que nunca muda).
          renderMapaMuscular() so repinta cor de path, lista, chip e painel —
@@ -5627,6 +5680,27 @@
 <!-- MODAL: REGISTRAR SESSAO (ALUNO)             -->
 <!-- =========================================== -->
 <!-- MODAL: REGISTRAR PESO (v23) -->
+<!-- v30.36.0 MODAL: ENVIAR FOTOS (lote). Cada foto leva data, pose e tipo proprios. -->
+<div id="modal-fotos" class="hidden fixed inset-0 bg-zinc-950/95 backdrop-blur-sm z-40 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="ft-m-t">
+  <div class="max-w-md mx-auto px-6 py-10">
+    <div class="flex items-center justify-between mb-6 pb-4 border-b border-zinc-800">
+      <div>
+        <div id="ft-m-t" class="display text-4xl">FOTOS</div>
+        <div class="mono text-[10px] text-zinc-500 tracking-widest">DATA, POSE E TIPO DE CADA UMA</div>
+      </div>
+      <button type="button" aria-label="Fechar" id="ft-m-x" class="tap-44 text-zinc-400 hover:text-white">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <div id="ft-m-lista" class="ft-lote"></div>
+    <div class="flex gap-3 pt-4">
+      <button type="button" id="ft-m-cancelar" class="btn flex-1">CANCELAR</button>
+      <button type="button" id="ft-m-enviar" class="btn btn-success flex-1">ENVIAR</button>
+    </div>
+    <div id="ft-m-status" class="mono text-xs text-center mt-3" aria-live="polite"></div>
+  </div>
+</div>
+
 <div id="modal-peso" class="hidden fixed inset-0 bg-zinc-950/95 backdrop-blur-sm z-40 overflow-y-auto">
   <div class="max-w-md mx-auto px-6 py-10">
     <div class="flex items-center justify-between mb-6 pb-4 border-b border-zinc-800">
@@ -6134,7 +6208,7 @@
 // A regex do sw.js e a do gate verificar_release.py leem a PRIMEIRA ocorrencia no
 // arquivo, entao a declaracao tem que existir uma vez so, numa linha so, e NENHUM
 // comentario pode repetir o formato dela (igual, aspas simples, versao, aspas).
-const FORJA_VERSION = 'v30.35.0';
+const FORJA_VERSION = 'v30.36.0';
 
 // v29.5.0: backend = Supabase (Postgres em sa-east-1). A anon key abaixo e
 // PUBLICA por design (igual a URL do Apps Script antes): sozinha ela nao
@@ -7009,6 +7083,7 @@ function logout() {
   limparRascunhoTreino();
   APP.trainerKey = null;
   APP.alunoSession = null;
+  APP.fotos = null; APP.fotosErro = ''; APP.ftSel = { pose: null, tipo: null, a: null, b: null };   // v30.36.0: fotos sao do aluno da sessao
   APP.data = null;
   APP.dataLoadedAt = 0;
   APP.dataIdentity = null;
@@ -7142,6 +7217,7 @@ function entrarComoAluno(sessao, data, opc) {
   APP.trainerKey = null;
   sessionStorage.removeItem('forja-trainer-key');
   APP.alunoSession = sessao;
+  APP.fotos = null; APP.fotosErro = ''; APP.ftSel = { pose: null, tipo: null, a: null, b: null };   // v30.36.0: fotos sao do aluno da sessao
   APP.data = data;
   marcarDataFresco();
   salvarDataCache();
@@ -7156,6 +7232,7 @@ function entrarComoAluno(sessao, data, opc) {
 
 function entrarComoTrainer(key, data) {
   APP.alunoSession = null;
+  APP.fotos = null; APP.fotosErro = ''; APP.ftSel = { pose: null, tipo: null, a: null, b: null };   // v30.36.0: fotos sao do aluno da sessao
   localStorage.removeItem('forja-aluno-session');
   APP.trainerKey = key;
   APP.data = data;
@@ -9446,8 +9523,269 @@ function renderAlunoDashboard() {
   renderAlunoPlano();
   renderMapaMuscular();
   renderAlunoPesoResumo();
+  if (APP.alunoAba === 'corpo') carregarFotos();   // v30.36.0
   if (APP.alunoAba === 'evolucao') renderAlunoHistorico();   // refresh em background com a aba aberta: mantem o dado atual
 }
+
+
+// ===== v30.36.0: FOTOS DE EVOLUCAO =====
+// Tabela fotos no Supabase (migration 20261202190000_forja_fotos). listarFotos traz so miniaturas; a foto cheia vem por
+// getFoto, uma por vez, e fica num cache de memoria. Regra da comparacao: AGORA = a foto mais recente da pose+tipo
+// escolhida; ANTES = a anterior mais proxima com data diferente. As setas trocam qualquer um dos dois lados.
+// A legenda (MES ANO) e desenhada por cima da imagem, sempre a partir de fotos.data.
+const FT_POSES = [{ v: 'frente', n: 'FRENTE' }, { v: 'lado', n: 'LADO' }, { v: 'costas', n: 'COSTAS' }];
+const FT_TIPOS = [{ v: 'relaxado', n: 'RELAXADO' }, { v: 'contraido', n: 'CONTRAÍDO' }];
+const FT_MESES = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET', 'OUT', 'NOV', 'DEZ'];
+APP.fotos = null;            // null = ainda nao carregou; [] = carregou vazio
+APP.fotosErro = '';
+APP.ftSel = { pose: null, tipo: null, a: null, b: null };   // a = indice ANTES, b = indice AGORA (na lista filtrada)
+const _ftCheia = new Map();  // pk -> data URL da foto cheia
+let _ftCarregando = null;
+
+function ftLegenda(iso) {
+  const m = /^(\d{4})-(\d{2})/.exec(String(iso || ''));
+  return m ? FT_MESES[parseInt(m[2], 10) - 1] + ' ' + m[1] : '';
+}
+function ftLista(pose, tipo) {
+  return (APP.fotos || []).filter(f => f.pose === pose && f.tipo === tipo)
+    .sort((x, y) => (x.data < y.data ? -1 : x.data > y.data ? 1 : x.pk - y.pk));
+}
+function ftParPadrao(lista) {
+  if (!lista.length) return { a: null, b: null };
+  const b = lista.length - 1;
+  let a = null;
+  for (let i = b - 1; i >= 0; i--) { if (lista[i].data !== lista[b].data) { a = i; break; } }
+  return { a: a, b: b };
+}
+async function carregarFotos(opc) {
+  opc = opc || {};
+  if (!APP.alunoSession || !APP.alunoSession.id) return;
+  if (APP.fotos && !opc.force) { renderFotos(); return; }
+  if (_ftCarregando) return _ftCarregando;
+  _ftCarregando = (async () => {
+    try {
+      const r = await apiGet({ action: 'listarFotos', id: APP.alunoSession.id, pin: APP.alunoSession.pin });
+      APP.fotos = Array.isArray(r.fotos) ? r.fotos : [];
+      APP.fotosErro = '';
+    } catch (e) {
+      console.warn('listarFotos', e);
+      if (!APP.fotos) APP.fotos = null;
+      APP.fotosErro = e.message || 'erro';
+    } finally {
+      _ftCarregando = null;
+      renderFotos();
+    }
+  })();
+  return _ftCarregando;
+}
+function ftEscolherPadrao() {
+  // comeca na pose+tipo cuja foto mais nova e a mais recente e que tem par (preferindo frente relaxado no empate)
+  let melhor = null;
+  FT_POSES.forEach(p => FT_TIPOS.forEach(t => {
+    const l = ftLista(p.v, t.v); if (!l.length) return;
+    const par = ftParPadrao(l), ult = l[l.length - 1].data;
+    const nota = (par.a != null ? 2 : 0) + (p.v === 'frente' && t.v === 'relaxado' ? 1 : 0);
+    if (!melhor || ult > melhor.ult || (ult === melhor.ult && nota > melhor.nota)) melhor = { pose: p.v, tipo: t.v, ult: ult, nota: nota };
+  }));
+  return melhor || { pose: 'frente', tipo: 'relaxado' };
+}
+function ftSelecionar(pose, tipo) {
+  const par = ftParPadrao(ftLista(pose, tipo));
+  APP.ftSel = { pose: pose, tipo: tipo, a: par.a, b: par.b };
+  renderFotos();
+}
+function renderFotos() {
+  const sec = $('aluno-fotos'), corpo = $('ft-corpo');
+  if (!sec || !corpo) return;
+  if (!APP.alunoSession || !APP.alunoSession.id) { sec.classList.add('hidden'); return; }
+  sec.classList.remove('hidden');
+  const segP = $('ft-seg-pose'), segT = $('ft-seg-tipo');
+  if (APP.fotos == null) {
+    segP.innerHTML = ''; segT.innerHTML = '';
+    corpo.innerHTML = APP.fotosErro
+      ? '<div class="ft-vazio">Não foi possível carregar as fotos (' + escapeHtml(APP.fotosErro) + '). <button type="button" class="ft-rm" id="ft-tentar">Tentar de novo</button></div>'
+      : '<div class="ft-vazio">Carregando fotos…</div>';
+    const bt = $('ft-tentar'); if (bt) bt.onclick = () => carregarFotos({ force: true });
+    return;
+  }
+  if (!APP.ftSel.pose) { const p = ftEscolherPadrao(); ftSelecionar(p.pose, p.tipo); return; }
+  const sel = APP.ftSel;
+  segP.innerHTML = FT_POSES.map(p => {
+    const n = (APP.fotos || []).filter(f => f.pose === p.v).length;
+    return '<button type="button" data-pose="' + p.v + '" aria-pressed="' + (sel.pose === p.v) + '">' + p.n + '<span class="ft-n">' + n + '</span></button>';
+  }).join('');
+  segT.innerHTML = FT_TIPOS.map(t => {
+    const n = ftLista(sel.pose, t.v).length;
+    return '<button type="button" data-tipo="' + t.v + '" aria-pressed="' + (sel.tipo === t.v) + '">' + t.n + '<span class="ft-n">' + n + '</span></button>';
+  }).join('');
+  segP.querySelectorAll('button').forEach(b => { b.onclick = () => ftSelecionar(b.dataset.pose, sel.tipo); });
+  segT.querySelectorAll('button').forEach(b => { b.onclick = () => ftSelecionar(sel.pose, b.dataset.tipo); });
+
+  const lista = ftLista(sel.pose, sel.tipo);
+  if (!APP.fotos.length) { corpo.innerHTML = '<div class="ft-vazio">Nenhuma foto ainda. Toque em ADICIONAR e escolha as fotos da galeria.</div>'; return; }
+  if (!lista.length) { corpo.innerHTML = '<div class="ft-vazio">Sem foto nesta pose e tipo.</div>'; return; }
+  const lados = sel.a != null ? [['a', 'ANTES'], ['b', 'AGORA']] : [['b', 'AGORA']];
+  corpo.innerHTML = '<div class="ft-par' + (lados.length === 1 ? ' ft-um' : '') + '">' + lados.map(([k, rot]) => {
+    const f = lista[sel[k]];
+    return '<figure class="ft-fig">' +
+      '<button type="button" class="ft-moldura" data-k="' + k + '" aria-label="Ampliar foto ' + rot.toLowerCase() + ', ' + escapeHtml(ftLegenda(f.data)) + '">' +
+        '<img alt="" data-pk="' + f.pk + '">' +
+        '<span class="ft-tag' + (k === 'b' ? ' ft-agora' : '') + '">' + rot + '</span>' +
+        '<span class="ft-leg">' + escapeHtml(ftLegenda(f.data)) + '</span>' +
+      '</button>' +
+      '<div class="ft-nav">' +
+        '<button type="button" data-k="' + k + '" data-d="-1" aria-label="Foto ' + rot.toLowerCase() + ' mais antiga"' + (sel[k] <= 0 || (k === 'b' && sel.a != null && sel[k] - 1 <= sel.a) ? ' disabled' : '') + '>◂</button>' +
+        '<span>' + fmtDate(f.data) + '</span>' +
+        '<button type="button" data-k="' + k + '" data-d="1" aria-label="Foto ' + rot.toLowerCase() + ' mais recente"' + (sel[k] >= lista.length - 1 || (k === 'a' && sel[k] + 1 >= sel.b) ? ' disabled' : '') + '>▸</button>' +
+      '</div>' +
+      '<button type="button" class="ft-rm" data-rm="' + f.pk + '">remover esta foto</button>' +
+    '</figure>';
+  }).join('') + '</div>' + ftResumo(lista, sel);
+
+  corpo.querySelectorAll('img[data-pk]').forEach(img => {
+    const f = lista.find(x => String(x.pk) === img.dataset.pk);
+    img.src = _ftCheia.get(f.pk) || f.thumb;   // miniatura na hora, foto cheia quando chegar
+    ftBaixarCheia(f.pk).then(u => { if (u && img.isConnected && img.dataset.pk === String(f.pk)) img.src = u; });
+  });
+  corpo.querySelectorAll('.ft-nav button').forEach(b => {
+    b.onclick = () => { const k = b.dataset.k; APP.ftSel[k] += parseInt(b.dataset.d, 10); renderFotos(); };
+  });
+  corpo.querySelectorAll('.ft-moldura').forEach(b => {
+    b.onclick = () => { const f = lista[sel[b.dataset.k]]; ftZoom(f); };
+  });
+  corpo.querySelectorAll('[data-rm]').forEach(b => { b.onclick = () => ftRemover(b.dataset.rm); });
+}
+function ftResumo(lista, sel) {
+  const d0 = lista[0].data, d1 = lista[lista.length - 1].data;
+  let t = lista.length + (lista.length === 1 ? ' foto' : ' fotos') + ' nesta pose';
+  if (lista.length > 1) t += ' · de ' + ftLegenda(d0).toLowerCase() + ' a ' + ftLegenda(d1).toLowerCase();
+  if (sel.a == null) t += ' · tire outra nesta mesma pose para comparar';
+  else {
+    const dias = Math.round((Date.parse(lista[sel.b].data) - Date.parse(lista[sel.a].data)) / 86400000);
+    t += ' · intervalo de ' + dias + ' dias';
+  }
+  return '<div class="ft-sub">' + escapeHtml(t) + '</div>';
+}
+async function ftBaixarCheia(pk) {
+  if (_ftCheia.has(pk)) return _ftCheia.get(pk);
+  try {
+    const r = await apiGet({ action: 'getFoto', id: APP.alunoSession.id, pin: APP.alunoSession.pin, pk: String(pk) });
+    if (r && typeof r.imagem === 'string' && r.imagem.indexOf('data:image/jpeg;base64,') === 0) { _ftCheia.set(pk, r.imagem); return r.imagem; }
+  } catch (e) { console.warn('getFoto', e); }
+  return null;
+}
+function ftZoom(f) {
+  const z = document.createElement('div');
+  z.id = 'ft-zoom'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-modal', 'true'); z.setAttribute('aria-label', 'Foto ' + ftLegenda(f.data) + ', toque para fechar'); z.tabIndex = -1;
+  const img = document.createElement('img'); img.alt = 'Foto de ' + ftLegenda(f.data); img.src = _ftCheia.get(f.pk) || f.thumb;
+  const leg = document.createElement('span'); leg.className = 'ft-leg'; leg.textContent = ftLegenda(f.data);
+  z.appendChild(img); z.appendChild(leg);
+  const fechar = () => { z.remove(); document.removeEventListener('keydown', esc); };
+  const esc = (e) => { if (e.key === 'Escape') fechar(); };
+  z.onclick = fechar; document.addEventListener('keydown', esc);
+  document.body.appendChild(z); z.focus();
+  ftBaixarCheia(f.pk).then(u => { if (u && z.isConnected) img.src = u; });
+}
+async function ftRemover(pk) {
+  if (!confirm('Remover esta foto do FORJA? Não dá para desfazer.')) return;
+  showLoading(true);
+  try {
+    await apiPost({ action: 'removerFoto', aluno_id: APP.alunoSession.id, pin: APP.alunoSession.pin, pk: String(pk) });
+    _ftCheia.delete(parseInt(pk, 10));
+    APP.fotos = (APP.fotos || []).filter(f => String(f.pk) !== String(pk));
+    ftSelecionar(APP.ftSel.pose, APP.ftSel.tipo);
+    toast('Foto removida', 'success');
+  } catch (e) { toast('Não removeu: ' + e.message, 'error'); }
+  finally { showLoading(false); }
+}
+
+// --- envio em lote ---
+let _ftLote = [];
+function ftIsoLocal(ms) {
+  const d = new Date(ms || Date.now());
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+function ftCarregarImg(file) {
+  return new Promise((ok, falha) => {
+    const url = URL.createObjectURL(file), img = new Image();
+    img.onload = () => { ok({ img: img, url: url }); };
+    img.onerror = () => { URL.revokeObjectURL(url); falha(new Error('imagem ilegível')); };
+    img.src = url;
+  });
+}
+function ftJpeg(img, lado, q) {
+  const w0 = img.naturalWidth, h0 = img.naturalHeight, k = Math.min(1, lado / Math.max(w0, h0));
+  const c = document.createElement('canvas'); c.width = Math.round(w0 * k); c.height = Math.round(h0 * k);
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);   // a orientacao EXIF ja vem aplicada pelo navegador (image-orientation: from-image)
+  return c.toDataURL('image/jpeg', q);
+}
+$('ft-arquivo').onchange = (ev) => {
+  const arqs = Array.from(ev.target.files || []).filter(f => /^image\//.test(f.type)).slice(0, 20);
+  ev.target.value = '';
+  if (!arqs.length) return;
+  const sel = APP.ftSel || {};
+  _ftLote = arqs.map(f => ({ file: f, data: ftIsoLocal(f.lastModified), pose: sel.pose || 'frente', tipo: sel.tipo || 'relaxado', feito: false }));
+  ftRenderLote();
+  $('ft-m-status').textContent = arqs.length + (arqs.length === 1 ? ' foto' : ' fotos') + '. A data vem do arquivo: confira antes de enviar.';
+  $('modal-fotos').classList.remove('hidden');
+};
+$('ft-add').onclick = () => $('ft-arquivo').click();
+function ftRenderLote() {
+  const c = $('ft-m-lista');
+  c.innerHTML = _ftLote.map((it, i) =>
+    '<div class="ft-item" data-i="' + i + '">' +
+      '<img alt="Foto ' + (i + 1) + '">' +
+      '<div class="ft-campos">' +
+        '<div><label for="ft-d-' + i + '">DATA DA FOTO</label><input id="ft-d-' + i + '" type="date" value="' + it.data + '"></div>' +
+        '<div><label for="ft-p-' + i + '">POSE</label><select id="ft-p-' + i + '">' + FT_POSES.map(p => '<option value="' + p.v + '"' + (it.pose === p.v ? ' selected' : '') + '>' + p.n + '</option>').join('') + '</select></div>' +
+        '<div><label for="ft-t-' + i + '">TIPO</label><select id="ft-t-' + i + '">' + FT_TIPOS.map(t => '<option value="' + t.v + '"' + (it.tipo === t.v ? ' selected' : '') + '>' + t.n + '</option>').join('') + '</select></div>' +
+        '<div class="ft-st" id="ft-s-' + i + '"></div>' +
+      '</div>' +
+    '</div>').join('');
+  _ftLote.forEach((it, i) => {
+    const img = c.querySelector('.ft-item[data-i="' + i + '"] img');
+    const u = URL.createObjectURL(it.file); img.onload = () => URL.revokeObjectURL(u); img.src = u;
+    $('ft-d-' + i).onchange = (e) => { it.data = e.target.value; };
+    $('ft-p-' + i).onchange = (e) => { it.pose = e.target.value; };
+    $('ft-t-' + i).onchange = (e) => { it.tipo = e.target.value; };
+  });
+}
+function ftFecharLote() { $('modal-fotos').classList.add('hidden'); _ftLote = []; $('ft-m-lista').innerHTML = ''; }
+$('ft-m-x').onclick = ftFecharLote;
+$('ft-m-cancelar').onclick = ftFecharLote;
+$('ft-m-enviar').onclick = async () => {
+  const st = $('ft-m-status'), bt = $('ft-m-enviar');
+  if (!_ftLote.length) return;
+  if (_ftLote.some(it => !/^\d{4}-\d{2}-\d{2}$/.test(it.data || ''))) { st.textContent = 'Falta a data em alguma foto.'; return; }
+  bt.disabled = true;
+  let ok = 0, erro = 0;
+  for (let i = 0; i < _ftLote.length; i++) {
+    const it = _ftLote[i], si = $('ft-s-' + i);
+    if (it.feito) { ok++; continue; }
+    st.textContent = 'Enviando ' + (i + 1) + ' de ' + _ftLote.length + '…';
+    if (si) si.textContent = 'enviando…';
+    let carregada = null;
+    try {
+      carregada = await ftCarregarImg(it.file);
+      let imagem = ftJpeg(carregada.img, 1280, 0.8);
+      if (imagem.length > 1150000) imagem = ftJpeg(carregada.img, 1080, 0.7);
+      const thumb = ftJpeg(carregada.img, 360, 0.68);
+      await apiPost({ action: 'salvarFoto', aluno_id: APP.alunoSession.id, pin: APP.alunoSession.pin,
+                      data: it.data, pose: it.pose, tipo: it.tipo, obs: '', imagem: imagem, thumb: thumb });
+      it.feito = true; ok++;
+      if (si) si.textContent = '✓ enviada';
+    } catch (e) {
+      erro++;
+      if (si) si.textContent = '✗ ' + e.message;
+    } finally {
+      if (carregada) URL.revokeObjectURL(carregada.url);
+    }
+  }
+  bt.disabled = false;
+  if (ok) { APP.ftSel = { pose: null, tipo: null, a: null, b: null }; await carregarFotos({ force: true }); }
+  if (!erro) { toast(ok + (ok === 1 ? ' foto salva' : ' fotos salvas'), 'success'); ftFecharLote(); }
+  else st.textContent = ok + ' enviadas, ' + erro + ' com erro. Toque em ENVIAR para tentar as que faltaram.';
+};
 
 // v30.30.0: aba CORPO — ultima pesagem + variacao vs. a anterior (so textContent; o historico completo segue no modal PESO)
 function renderAlunoPesoResumo() {
@@ -9547,6 +9885,7 @@ function setAlunoAba(aba, opc) {
     } catch (e) { /* historico indisponivel (iframe, modo restrito): as abas funcionam igual, so sem o botao voltar */ }
   }
   // a EVOLUCAO nao tem render proprio no dashboard: monta ao abrir (era o que o botao EVOLUCAO fazia), sempre com o dado atual
+  if (aba === 'corpo') { try { carregarFotos(); } catch (e) { console.warn('carregarFotos', e); } }   // v30.36.0
   if (aba === 'evolucao' && APP.data) { try { renderAlunoHistorico(); } catch (e) { console.error('renderAlunoHistorico', e); } }
   const main = sec.querySelector('main');
   if (main) { main.classList.remove('fade-in'); void main.offsetWidth; main.classList.add('fade-in'); }
